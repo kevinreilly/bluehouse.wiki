@@ -14,7 +14,7 @@
 <details>
   <summary>Events</summary>
   <ul>
-    <li><a href="https://github.com/kevinreilly/bluehouse/wiki/Evlia's-Exit">Elvia's Exit</a></li>
+    <li><a href="https://github.com/kevinreilly/bluehouse/wiki/Elvia's-Exit">Elvia's Exit</a></li>
   </ul>
 </details>
 <details>
