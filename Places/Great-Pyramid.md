@@ -1,0 +1,4 @@
+# Great Pyramid
+The largest structure in the city. It resembles the four sided Mayan pyramid of Chichen Itza but on a much grander scale. Each tier of the pyramid is full of small structures and massive [breadnut canopy trees](https://github.com/kevinreilly/bluehouse/wiki/Breadnut-Tree). This makes the pyramid resemble a massive hill with a wide staircase running up all four sides.
+
+Tiers of the same level are connected underneath the staircases with a tunnel that is as wide as the tier itself and through tunnels that run through the center of the pyramid and branch out to the other four sides. Small open-air stairways run up from the tiers to the main starcases. Indoor staircases also run from one tier to another from within the inner tunnels.
