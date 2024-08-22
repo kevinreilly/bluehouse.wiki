@@ -1,2 +1,2 @@
 # Mara's Mourning
-Mara assumes a new identity and detaches herself from her memory core.
+After Elvia's Exit, Mara is emotionally distraught and ostracizes herself in the inner sanctum of the Great Pyramid. Here she decides to establish a new identity and detach herself from her memory core. In this new identity she places a failsafe so that someday she could return to herself.
